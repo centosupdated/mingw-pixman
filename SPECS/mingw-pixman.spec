@@ -13,7 +13,7 @@ Source0:        http://cairographics.org/releases/pixman-%{version}.tar.gz
 Source1:        make-pixman-snapshot.sh
 
 BuildArch:      noarch
-ExclusiveArch: %{ix86} x86_64
+ExclusiveArch: %{ix86} x86_64 %{arm}
 
 BuildRequires:  mingw32-filesystem >= 95
 BuildRequires:  mingw32-gcc
